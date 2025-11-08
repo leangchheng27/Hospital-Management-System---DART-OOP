@@ -1,0 +1,4 @@
+[
+{"id":"a1f2962b","patientId":"P001","doctorId":"D001","date":"2025-11-08T01:00:00.000","notes":"","status":"Completed"},
+{"id":"c2534a78","patientId":"P002","doctorId":"D005","date":"2025-11-08T01:00:00.000","notes":"","status":"Scheduled"}
+]
